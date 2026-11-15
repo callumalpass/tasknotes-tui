@@ -1,3 +1,5 @@
+> **Archived (November 2026).** This terminal app is built on the deprecated [mdbase-rs](https://github.com/callumalpass/mdbase-rs) engine and is no longer maintained. For TaskNotes, use the [TaskNotes Obsidian plugin](https://github.com/callumalpass/tasknotes) or the TaskNotes app at [tasknotes.dev](https://tasknotes.dev).
+
 # tasknotes-tui
 
 A terminal interface for managing Markdown-based tasks. Built in Rust on top of
